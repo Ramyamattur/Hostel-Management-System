@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hostel Management System (Spring Boot + H2 + Bootstrap)
 
 REST API + web UI. No MySQL needed: data is stored in an embedded H2 database (file ./data/hosteldb).
@@ -25,3 +26,6 @@ PendingFees = hostel.total-fee (application.properties, default 60000) - FeesPai
 | Admissions | GET | /reports/admissions?start=2026-06-01&end=2026-07-31 | 200 |
 
 Sample POST body: {"studentName":"Asha","roomNumber":"A-103","admissionDate":"2026-08-01","feesPaid":20000}
+=======
+# Hostel-Management-System
+>>>>>>> 6db28b2c74302699918d8b0526d4778b707a6d20
