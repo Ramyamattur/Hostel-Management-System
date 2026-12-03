@@ -5,3 +5,9 @@
 https://github.com/user-attachments/assets/7ce2f72a-a79d-4b1d-953c-e75f20d5b3b4
 
 https://github.com/user-attachments/assets/192094c3-7729-4903-a287-5f4bff1a66d8
+
+
+
+
+
+Live_Demo:https://hostel-management-system-production-5d4224e3.up.railway.app/
