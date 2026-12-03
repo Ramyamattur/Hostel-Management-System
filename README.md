@@ -148,7 +148,28 @@ The Hostel Management System is developed to simplify hostel administration by m
  
  
  
+ ScreenShorts
+
+
+
+
+
+ Homepage:
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <img width="1902" height="891" alt="Screenshot 2026-12-03 213806" src="https://github.com/user-attachments/assets/a227e6f2-accb-436b-b828-335f08d78177" />
+
  
  
  
