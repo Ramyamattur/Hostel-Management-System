@@ -148,15 +148,34 @@ The Hostel Management System is developed to simplify hostel administration by m
  
  
  
- ScreenShorts
+# Hostel Management System
 
+## 1. Dashboard
+![Dashboard](Dashboard.png)
 
+## 2. Add Student
+![Add Student](AddStudent.png)
 
+## 3. View Records
+![View Records](ViewRecords.png)
 
+## 4. Edit Student
+![Edit Student](EditStudent.png)
 
- Homepage:
- 
-![Hostel Manegement System] (https://github.com/Ramyamattur/Hostel-Management-System/blob/a7a25a1b4b9521291f54ebae02d8632ba23712d8/Screenshot%202026-12-03%20214637.png)
+## 5. Report 1 - Pending Fees by Student ID
+![Report 1](PendingFeesByID.png)
+
+## 6. Report 2 - Pending Fees by Admission Date
+![Report 2](PendingFeesByDate.png)
+
+## 7. Report 3 - View All Pending Fees
+![Report 3](AllPendingFees.png)
+
+### 6. Pending Fees – Filter by Admission Date
+![Pending Fees by Date](PendingFeesByDate.png)
+
+### 7. View All Pending Fees Details
+![All Pending Fees](AllPendingFees.png)
 
  
  
