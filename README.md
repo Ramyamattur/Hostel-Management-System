@@ -168,7 +168,7 @@ The Hostel Management System is developed to simplify hostel administration by m
  
  
  
- <img width="1902" height="891" alt="Screenshot 2026-12-03 213806" src="https://github.com/user-attachments/assets/a227e6f2-accb-436b-b828-335f08d78177" />
+ 
 
  
  Add student:
@@ -184,8 +184,7 @@ The Hostel Management System is developed to simplify hostel administration by m
 
 
 
-
-<img width="1900" height="954" alt="Screenshot 2026-12-03 214609" src="https://github.com/user-attachments/assets/a108384a-4158-4174-a7df-97a5caafcdc7" />
+ 
 
 
 
@@ -210,9 +209,7 @@ Update :
 
 
 
-
-<img width="1868" height="895" alt="Screenshot 2026-12-03 214624" src="https://github.com/user-attachments/assets/4d4282d1-7b21-4b4c-be65-d80780a9cc68" />
-
+ 
 
 
 
@@ -229,8 +226,7 @@ Delete :
 
 
 
-
-<img width="1840" height="860" alt="Screenshot 2026-12-03 214637" src="https://github.com/user-attachments/assets/4a61517c-8e14-498c-b3e2-a93fd1ec4f8f" />
+ 
 
 
 
