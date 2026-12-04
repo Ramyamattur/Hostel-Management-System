@@ -156,7 +156,8 @@ The Hostel Management System is developed to simplify hostel administration by m
 
  Homepage:
  
- 
+![Hostel Manegement System] (https://github.com/Ramyamattur/Hostel-Management-System/blob/a7a25a1b4b9521291f54ebae02d8632ba23712d8/Screenshot%202026-12-03%20214637.png)
+
  
  
  
