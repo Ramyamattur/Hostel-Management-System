@@ -180,7 +180,7 @@ The Hostel Management System is developed to simplify hostel administration by m
  
 
  
- Add student:
+ ## 4. Upadte Student
 
 
 
@@ -204,7 +204,7 @@ The Hostel Management System is developed to simplify hostel administration by m
 
 
 
-Update :
+ 
 
 
 
@@ -223,8 +223,7 @@ Update :
 
 
 
-Delete :
-
+ 
 
 
 
