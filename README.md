@@ -178,9 +178,7 @@ The Hostel Management System is developed to simplify hostel administration by m
  
  
  
-
  
- ## 4. Upadte Student
 
 
 
