@@ -144,7 +144,7 @@ The Hostel Management System is developed to simplify hostel administration by m
  
  
  
- Live_Demo:https://hostel-management-system-production-5d4224e3.up.railway.app/
+ Live_Demo:https://hostel-management-system-8zt5.onrender.com/
  
  
  
