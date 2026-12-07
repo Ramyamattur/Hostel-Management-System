@@ -24,7 +24,9 @@
       <div class="col-md-4">
         <label class="form-label mb-1">Room Number</label>
         <div class="input-group">
-          <input type="text" id="roomNo" class="form-control" placeholder="e.g. A-101">
+          <select id="roomNo" class="form-select">
+            <option value="">-- Select room --</option>
+          </select>
           <button class="btn btn-info" id="btnRoom">Search</button>
         </div>
       </div>
@@ -70,7 +72,9 @@
         <div class="mb-3"><label class="form-label">Student Name</label>
           <input id="studentName" class="form-control" maxlength="100" required></div>
         <div class="mb-3"><label class="form-label">Room Number</label>
-          <input id="roomNumber" class="form-control" placeholder="A-101" required></div>
+          <select id="roomNumber" class="form-select" required>
+            <option value="">-- Select room --</option>
+          </select></div>
         <div class="mb-3"><label class="form-label">Admission Date</label>
           <input type="date" id="admissionDate" class="form-control" required></div>
         <div class="mb-3"><label class="form-label">Fees Paid</label>

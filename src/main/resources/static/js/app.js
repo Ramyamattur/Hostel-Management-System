@@ -4,6 +4,19 @@ const studentModal = new bootstrap.Modal($('studentModal'));
 const deleteModal = new bootstrap.Modal($('deleteModal'));
 let deleteId = null;
 
+// Room dropdown: Blocks A-B, floors 1-3, 10 rooms per floor (A-101 ... B-310)
+const BLOCKS = ['A', 'B'], FLOORS = [1, 2, 3], ROOMS_PER_FLOOR = 10;
+function fillRoomSelect(select) {
+  select.innerHTML = '<option value="">-- Select room --</option>' + BLOCKS.map(b =>
+    `<optgroup label="Block ${b}">` + FLOORS.flatMap(f =>
+      Array.from({ length: ROOMS_PER_FLOOR }, (_, i) => {
+        const r = `${b}-${f}${String(i + 1).padStart(2, '0')}`;
+        return `<option value="${r}">${r}</option>`;
+      })).join('') + '</optgroup>').join('');
+}
+fillRoomSelect($('roomNo'));
+fillRoomSelect($('roomNumber'));
+
 const money = v => 'Rs. ' + Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -61,7 +74,7 @@ $('btnAll').onclick = loadAll;
 $('btnPending').onclick = () => loadReport('pending-fees', null, 'Report: Students with Pending Fees');
 $('btnRoom').onclick = () => {
   const roomNo = $('roomNo').value.trim();
-  if (!roomNo) return showAlert('Enter a room number', 'warning');
+  if (!roomNo) return showAlert('Select a room number', 'warning');
   loadReport('room', { roomNo }, `Report: Room ${roomNo.toUpperCase()} occupants`);
 };
 $('btnRange').onclick = () => {
@@ -71,7 +84,7 @@ $('btnRange').onclick = () => {
 };
 
 $('btnAdd').onclick = () => {
-  $('studentForm').reset(); $('studentId').value = '';
+  $('studentForm').reset(); fillRoomSelect($('roomNumber')); $('studentId').value = '';
   $('modalTitle').textContent = 'Add Student'; $('formError').classList.add('d-none');
   $('admissionDate').max = new Date().toISOString().split('T')[0];
   studentModal.show();
@@ -80,7 +93,12 @@ $('btnAdd').onclick = () => {
 async function openEdit(id) {
   try {
     const s = await request(`${API}/${id}`);
-    $('studentId').value = s.id; $('studentName').value = s.studentName; $('roomNumber').value = s.roomNumber;
+    $('studentId').value = s.id; $('studentName').value = s.studentName;
+    // keep older records editable even if their room is not in the dropdown list
+    if (![...$('roomNumber').options].some(o => o.value === s.roomNumber)) {
+      $('roomNumber').add(new Option(s.roomNumber, s.roomNumber));
+    }
+    $('roomNumber').value = s.roomNumber;
     $('admissionDate').value = s.admissionDate; $('feesPaid').value = s.feesPaid;
     $('modalTitle').textContent = 'Edit Student'; $('formError').classList.add('d-none');
     studentModal.show();
